@@ -34,3 +34,22 @@ To recapture: `node tools/capture/capture.js <url> <outdir> index.html` and
 
 Put each proposal in its own folder (e.g. `proposals/01-.../`) as a copy of the baseline,
 so the baseline stays unmodified for side-by-side comparison.
+
+## Proposal 01: Archive Skins
+
+`baseline/ew51u1db/archive-skins/` (`index.html`, `mobile.html`) is the first proposed version.
+It is generated from the baseline by `python3 tools/proposals/build-archive-skins.py`, so the
+baseline itself never changes. Changes:
+
+1. Warmer palette taken from the 1920s–30s ads (paper, ink brown, forest green, Lux red),
+   applied by remapping the site's colour tokens in copies of the CSS (`archive-skins/css/`).
+2. A finish picker under the product name: Original or one of three Archive Skins
+   (Luxmetoden 1926, Vacuum Mobile, Le ultime creazioni). It swaps image, name and price.
+3. New sections before the bundle offer and specs: the Archive Skins story, the archive ads
+   with a timeline, skins sold separately for existing models, and the campaign.
+4. A note to readers at the bottom listing what changed and linking to the unchanged page.
+
+Assumptions in the prototype, not facts: prices (+299 SEK edition, 349 SEK per skin), which
+series the skins fit, the 2027 launch year, the campaign hashtag. The skinned product images are
+rough concept renders made by mapping the ads onto the product photo (`render-*.webp`).
+Archive images and the campaign poster were supplied by the project group.
