@@ -1,8 +1,8 @@
 /* Archive Skins – förslag. Utförandeväljaren byter bild, namn och pris. Inget köp görs. */
 (function(){
   var V={
-    lux:{name:'Archive Skin · Luxmetoden 1926',img:'img/poster-luxmetoden.jpg',price:'2 615 SEK',poster:true},
-    nothing:{name:'Archive Skin · Nothing sucks like Electrolux',img:'img/poster-nothing-sucks.jpg',price:'2 615 SEK',poster:true},
+    lux:{name:'Archive Skin · Luxmetoden 1926',img:'img/poster-luxmetoden.jpg',price:'2 316 SEK',poster:true},
+    nothing:{name:'Archive Skin · Nothing sucks like Electrolux',img:'img/poster-nothing-sucks.jpg',price:'2 316 SEK',poster:true},
     original:{name:'Standard · Light Denim Blue',img:'../assets/img/250718IZZQ-tif-8b3ffb28.avif',price:'2 316 SEK',poster:false}
   };
   var main=document.querySelector('.product-landing__top .swiper-slide img');

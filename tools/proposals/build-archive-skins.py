@@ -37,7 +37,7 @@ PICKER = '''<div class="ax-picker" role="radiogroup" aria-labelledby="ax-picker-
 <button type="button" class="ax-swatch" role="radio" aria-checked="false" data-v="nothing" aria-label="Archive Skin Nothing sucks like Electrolux"><span style="background-image:url(img/skin-nothing-sucks.jpg)"></span></button>
 <button type="button" class="ax-swatch" role="radio" aria-checked="false" data-v="original" aria-label="Standard design, Light Denim Blue"><span style="background:#5d7487"></span></button>
 </div>
-<p class="ax-picker__note">The same floor washer in every finish. Archive Skin +299 SEK, removable. <a href="#archive-skins">About the archive</a></p>
+<p class="ax-picker__note">Same floor washer, same price in every finish. The Archive Skin is removable. <a href="#archive-skins">About the archive</a></p>
 </div>'''
 
 NEWS = '<a class="ax-new" href="#archive-skins"><span class="ax-new__dot">New</span>Archive Skins: a century of Electrolux design, on your floor washer<span class="ax-new__arrow" aria-hidden="true">→</span></a>'
@@ -86,8 +86,8 @@ SECTIONS = '''
 <figure class="ax-figure"><img src="img/customised-canister.jpg" alt="An Electrolux canister vacuum cleaner wearing the Nothing sucks like Electrolux skin, on a wooden floor." loading="lazy"><figcaption>The Nothing sucks like Electrolux skin on an existing Electrolux canister vacuum.</figcaption></figure>
 <p class="ax-lead">You don't need a new vacuum cleaner. The skins are sold separately as large, removable sheets for Electrolux vacuum cleaners, online and in store at selected retailers.</p>
 <div class="ax-shop ax-shop--two">
-<div class="ax-product"><div class="ax-product__img"><img src="img/skin-luxmetoden.jpg" alt="Skin sheet with the Luxmetoden 1926 design" loading="lazy"></div><h3>Archive Skin · Luxmetoden 1926</h3><p class="ax-product__fit">Fits the 500, 700 and 900 series</p><div class="ax-product__price">349 SEK</div><a class="ax-btn" href="#" data-ax-buy>Add to basket</a><div class="ax-toast" aria-live="polite"></div></div>
-<div class="ax-product"><div class="ax-product__img"><img src="img/skin-nothing-sucks.jpg" alt="Skin sheet with the Nothing sucks like Electrolux design" loading="lazy"></div><h3>Archive Skin · Nothing sucks like Electrolux</h3><p class="ax-product__fit">Fits the 500, 700 and 900 series</p><div class="ax-product__price">349 SEK</div><a class="ax-btn" href="#" data-ax-buy>Add to basket</a><div class="ax-toast" aria-live="polite"></div></div>
+<div class="ax-product"><div class="ax-product__img"><img src="img/skin-luxmetoden.jpg" alt="Skin sheet with the Luxmetoden 1926 design" loading="lazy"></div><h3>Archive Skin · Luxmetoden 1926</h3><p class="ax-product__fit">Fits the 500, 700 and 900 series</p><div class="ax-product__price">50 SEK</div><a class="ax-btn" href="#" data-ax-buy>Add to basket</a><div class="ax-toast" aria-live="polite"></div></div>
+<div class="ax-product"><div class="ax-product__img"><img src="img/skin-nothing-sucks.jpg" alt="Skin sheet with the Nothing sucks like Electrolux design" loading="lazy"></div><h3>Archive Skin · Nothing sucks like Electrolux</h3><p class="ax-product__fit">Fits the 500, 700 and 900 series</p><div class="ax-product__price">50 SEK</div><a class="ax-btn" href="#" data-ax-buy>Add to basket</a><div class="ax-toast" aria-live="polite"></div></div>
 </div>
 </div>
 </details>

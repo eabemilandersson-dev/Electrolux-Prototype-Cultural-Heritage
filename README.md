@@ -52,5 +52,5 @@ baseline itself never changes. Changes:
 5. The whole visible page is in English (translations in `tools/proposals/archive-skins-en.json`).
 6. A note to readers at the bottom listing what changed and linking to the unchanged page.
 
-Assumptions in the prototype, not facts: prices (+299 SEK edition, 349 SEK per skin), which
+Assumptions in the prototype, not facts: prices (skin edition at the standard price, 50 SEK per separate skin), which
 series the skins fit, the 2027 launch year, the campaign hashtag. Archive images and the two posters were supplied by the project group.
