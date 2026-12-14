@@ -115,3 +115,12 @@
 .ax-life__grid b{display:block;font-weight:600;font-size:16px;margin-bottom:6px}
 @media (max-width:900px){.ax-life__grid{grid-template-columns:1fr 1fr;row-gap:8px}}
 @media (max-width:520px){.ax-life__grid{grid-template-columns:1fr}}
+
+/* Större bild för Archive Skin: affischen är stående, så galleriet blir högre i stället för kvadratiskt */
+.product-landing__top .swiper.ax-tall,.product-landing__top .swiper.ax-tall .swiper-wrapper,.product-landing__top .swiper.ax-tall .swiper-slide,.product-landing__top .swiper.ax-tall .swiper-slide>button{height:auto!important;max-height:none!important}
+.product-landing__top .swiper.ax-tall ._picture-container_1rrrk_1{--set-picture-container--aspect-ratio:auto;aspect-ratio:auto!important;height:640px}
+.product-landing__top .swiper.ax-tall picture,.product-landing__top .swiper.ax-tall img{height:100%!important;max-height:none!important}
+@media (max-width:767px){.product-landing__top .swiper.ax-tall ._picture-container_1rrrk_1{height:420px}}
+/* Rabattmärket står vid priset, med luft, i stället för i bildens hörn */
+.product-landing__left .image-gallery-product__tag{display:none!important}
+.ax-save{position:static!important;display:inline-flex!important;width:fit-content;margin:10px 0 4px!important}

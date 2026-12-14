@@ -9,9 +9,15 @@
   // Priset står både i köprutan och i den fasta raden; paketerbjudandets priser lämnas orörda
   var prices=[].filter.call(document.querySelectorAll('[data-webid="final-price"]'),function(e){return !e.closest('.soft-bundles') && /^2\s316 SEK/.test(e.textContent.trim());});
   var label=document.getElementById('ax-picked');
+  var slide=main && main.closest('.swiper');
+  // Rabattmärket flyttas från bildens hörn till priset i köprutan, där besparingen hör hemma
+  var tag=document.querySelector('.product-landing__left .image-gallery-product__tag-label');
+  var box=prices[0] && prices[0].closest('[data-webid="price-container"]');
+  if(tag && box){ tag.classList.add('ax-save'); box.parentNode.insertBefore(tag, box.nextSibling); }
   function pick(k,btn){
     var v=V[k]; if(!v) return;
     if(main){ main.src=v.img; main.removeAttribute('srcset'); main.classList.toggle('ax-poster',v.poster); main.alt=v.name; }
+    if(slide) slide.classList.toggle('ax-tall',v.poster);
     prices.forEach(function(e){e.textContent=v.price;});
     if(label) label.textContent=v.name;
     document.querySelectorAll('.ax-swatch').forEach(function(b){b.setAttribute('aria-checked',b===btn?'true':'false');});
