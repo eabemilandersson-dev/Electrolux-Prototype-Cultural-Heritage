@@ -43,13 +43,14 @@ baseline itself never changes. Changes:
 
 1. Warmer palette taken from the 1920s–30s ads (paper, ink brown, forest green, Lux red),
    applied by remapping the site's colour tokens in copies of the CSS (`archive-skins/css/`).
-2. A finish picker under the product name: Original or one of three Archive Skins
-   (Luxmetoden 1926, Vacuum Mobile, Le ultime creazioni). It swaps image, name and price.
+2. A finish picker under the product name: Archive Skin Luxmetoden 1926 (default),
+   Archive Skin Nothing sucks like Electrolux, or the standard design. It swaps image, name and price.
+   The skin images are the group's two campaign posters.
 3. New sections before the bundle offer and specs: the Archive Skins story, the archive ads
    with a timeline, skins sold separately for existing models, and the campaign.
-4. A note to readers at the bottom listing what changed and linking to the unchanged page.
+4. The top promo banner is hidden; the news is a small "New" label above the product name.
+5. The whole visible page is in English (translations in `tools/proposals/archive-skins-en.json`).
+6. A note to readers at the bottom listing what changed and linking to the unchanged page.
 
 Assumptions in the prototype, not facts: prices (+299 SEK edition, 349 SEK per skin), which
-series the skins fit, the 2027 launch year, the campaign hashtag. The skinned product images are
-rough concept renders made by mapping the ads onto the product photo (`render-*.webp`).
-Archive images and the campaign poster were supplied by the project group.
+series the skins fit, the 2027 launch year, the campaign hashtag. Archive images and the two posters were supplied by the project group.

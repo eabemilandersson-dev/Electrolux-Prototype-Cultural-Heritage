@@ -77,3 +77,15 @@
  .ax-timeline{grid-template-columns:repeat(2,1fr);row-gap:18px}
  .ax-swatch{width:50px;height:50px}
 }
+/* Nyheten visas på sidan i stället för i banderollen överst */
+._promo-banner_ry77o_1{display:none!important}
+.ax-new{display:flex;width:fit-content;align-items:center;gap:10px;margin:0 0 14px;padding:6px 14px 6px 6px;border:1px solid var(--ax-line);border-radius:999px;background:var(--ax-paper);color:var(--ax-ink);font:500 13px/1.3 "Electrolux Sans",sans-serif;text-decoration:none;max-width:100%;transition:border-color .2s}
+.ax-new:hover{border-color:var(--ax-red)}
+.ax-new__dot{flex:none;background:var(--ax-red);color:#fbf6ec;border-radius:999px;padding:4px 9px;font:600 11px/1 "Electrolux Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.ax-new__arrow{flex:none;color:var(--ax-red)}
+/* Affischerna i galleriet: hela bilden, ingen beskärning */
+.product-landing__top img.ax-poster{object-fit:contain!important;mix-blend-mode:multiply}
+.ax-cards--two{grid-template-columns:repeat(2,1fr)}
+.ax-shop--two{grid-template-columns:repeat(2,minmax(0,380px))}
+.ax-product__img img{object-position:center 40%}
+@media (max-width:900px){.ax-cards--two,.ax-shop--two{grid-template-columns:1fr}.ax-new{font-size:12px}}
