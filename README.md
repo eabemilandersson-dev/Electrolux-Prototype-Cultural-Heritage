@@ -41,13 +41,13 @@ so the baseline stays unmodified for side-by-side comparison.
 It is generated from the baseline by `python3 tools/proposals/build-archive-skins.py`, so the
 baseline itself never changes. Changes:
 
-1. Warmer palette taken from the 1920s–30s ads (paper, ink brown, forest green, Lux red),
+1. Warmer palette from the 1920s–30s ads (paper tones, Lux red) while Electrolux navy stays,
    applied by remapping the site's colour tokens in copies of the CSS (`archive-skins/css/`).
 2. A finish picker under the product name: Archive Skin Luxmetoden 1926 (default),
    Archive Skin Nothing sucks like Electrolux, or the standard design. It swaps image, name and price.
    The skin images are the group's two campaign posters.
-3. New sections before the bundle offer and specs: the Archive Skins story, the archive ads
-   with a timeline, skins sold separately for existing models, and the campaign.
+3. One Archive Skins section before the bundle offer and specs; the archive ads, timeline
+   and skins for existing models (with the group's customised canister photo) open on demand.
 4. The top promo banner is hidden; the news is a small "New" label above the product name.
 5. The whole visible page is in English (translations in `tools/proposals/archive-skins-en.json`).
 6. A note to readers at the bottom listing what changed and linking to the unchanged page.

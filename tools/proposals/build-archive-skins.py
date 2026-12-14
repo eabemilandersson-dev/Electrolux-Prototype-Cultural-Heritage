@@ -10,11 +10,8 @@ import re, os, sys, glob, pathlib, json
 ROOT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parents[2] / 'baseline/ew51u1db')
 OUT = ROOT / 'archive-skins'
 
-# Varm palett ur 1920–30-talsreklamen: papper, bläckbrunt, skogsgrönt, Lux-rött.
+# Varm palett ur 1920–30-talsreklamen: pappersytor och Lux-rött. Electrolux marinblå behålls.
 PALETTE = {
-    '#0a2354': '#2f4a3a',  # primär marinblå -> skogsgrön (knappar, sidfot)
-    '#03183f': '#2b211b',  # text -> bläckbrun
-    '#3d5275': '#6b5547', '#233a64': '#3f4f42', '#2e58ba': '#9a4a2a',
     '#e1e8eb': '#eadfca', '#c3cdd4': '#d6c6aa', '#f6f6f6': '#f3ead9', '#e8e8e8': '#e7dcc8',
     '#c92c25': '#a8302b', '#ffe0de': '#f2d6bf',
     '#ffffff': '#fbf6ec', '#fff': '#fbf6ec',
@@ -46,23 +43,17 @@ PICKER = '''<div class="ax-picker" role="radiogroup" aria-labelledby="ax-picker-
 NEWS = '<a class="ax-new" href="#archive-skins"><span class="ax-new__dot">New</span>Archive Skins: a century of Electrolux design, on your floor washer<span class="ax-new__arrow" aria-hidden="true">→</span></a>'
 
 SECTIONS = '''
-<section class="ax-section" id="archive-skins" aria-labelledby="ax-h-hero"><div class="ax-wrap ax-hero">
-<img src="img/poster-luxmetoden.jpg" alt="Poster: Electrolux Archive Skins. A floor washer wearing the 1926 Luxmetoden artwork, with an Electrolux factory in the background." width="884" height="1779" loading="lazy">
+<section class="ax-section ax-band" id="archive-skins" aria-labelledby="ax-h-hero"><div class="ax-wrap ax-hero">
+<img src="img/poster-luxmetoden.jpg" alt="Poster: Electrolux Archive Skins. A floor washer wearing the 1926 Luxmetoden artwork." width="884" height="1779" loading="lazy">
 <div><span class="ax-tag">Archive Skins</span>
 <h2 class="ax-h2" id="ax-h-hero">Modern technology inside. Over 100 years of design outside.</h2>
-<p class="ax-lead">Electrolux has made vacuum cleaners since the LUX 1 in 1912, seven years before the company was founded. Archive Skins give the 500 Wet Floor Washer a removable finish taken from our own archive of posters and brochures. Same floor washer, same warranty, but one that doesn't look like every other one.</p>
-<ul class="ax-list">
-<li>Choose a skin when you buy, or buy one for the Electrolux you already own.</li>
-<li>Removable and replaceable. Change the design whenever you like without touching the technology.</li>
-<li>The standard Light Denim Blue design is still available.</li>
-</ul>
-<div class="ax-btns"><a class="ax-btn" href="#gallery">Choose your skin</a><a class="ax-btn ax-btn--ghost" href="#skins-shop">Skins for existing models</a></div>
-</div></div></section>
-
-<section class="ax-section ax-section--paper" id="archive" aria-labelledby="ax-h-arkiv"><div class="ax-wrap">
-<span class="ax-tag">From the archive</span>
-<h2 class="ax-h2" id="ax-h-arkiv">The stories behind the skins</h2>
-<p class="ax-lead">Each Archive Skin is based on a real piece of Electrolux advertising. The skin shows that the technology you buy today has a long line of predecessors.</p>
+<p class="ax-lead">Electrolux has made vacuum cleaners since the LUX 1 in 1912. Archive Skins give the 500 Wet Floor Washer a removable finish from our own archive of posters and brochures. Same floor washer, same warranty, a design no one else has.</p>
+<div class="ax-btns"><a class="ax-btn" href="#gallery">Choose your skin</a></div>
+</div></div>
+<div class="ax-wrap ax-mores">
+<details class="ax-more" id="archive">
+<summary>The stories behind the skins</summary>
+<div class="ax-more__body">
 <div class="ax-cards ax-cards--two">
 <article class="ax-card"><div class="ax-card__img"><img src="img/ad-luxmetoden-1926.jpg" alt="Swedish brochure from 1926: a woman sails a Lux vacuum cleaner over the globe. Text: Luxmetoden användes över hela jorden." loading="lazy"></div>
 <div class="ax-card__body"><span class="ax-card__year">Sweden · 1926</span><h3>Luxmetoden, used all over the world</h3><p>“Luxmetoden användes över hela jorden”: the Lux vacuum as a craft sailing across the globe. Even then, Electrolux sold cleaning as something modern and free.</p></div></article>
@@ -75,29 +66,21 @@ SECTIONS = '''
 <div><b>1926</b>Luxmetoden, “used all over the world”</div>
 <div><b>2001</b>Trilobite, the first robot vacuum</div>
 <div><b>2004</b>Ergorapido, the first cordless stick vacuum</div>
-<div class="ax-future"><b>2027</b>Archive Skins</div>
 </div>
-</div></section>
+</div>
+</details>
 
-<section class="ax-section" id="skins-shop" aria-labelledby="ax-h-shop"><div class="ax-wrap">
-<span class="ax-tag">Skins sold separately</span>
-<h2 class="ax-h2" id="ax-h-shop">Give the Electrolux you own a new story</h2>
-<p class="ax-lead">You don't need a new vacuum cleaner. The skins are also sold separately as large, removable sheets that fit our stick vacuums.</p>
+<details class="ax-more" id="skins-shop">
+<summary>Skins for the Electrolux you already own</summary>
+<div class="ax-more__body">
+<figure class="ax-figure"><img src="img/customised-canister.jpg" alt="An Electrolux canister vacuum cleaner wearing the Nothing sucks like Electrolux skin, on a wooden floor." loading="lazy"><figcaption>The Nothing sucks like Electrolux skin on an existing Electrolux canister vacuum.</figcaption></figure>
+<p class="ax-lead">You don't need a new vacuum cleaner. The skins are sold separately as large, removable sheets for Electrolux vacuum cleaners, online and in store at selected retailers.</p>
 <div class="ax-shop ax-shop--two">
 <div class="ax-product"><div class="ax-product__img"><img src="img/skin-luxmetoden.jpg" alt="Skin sheet with the Luxmetoden 1926 design" loading="lazy"></div><h3>Archive Skin · Luxmetoden 1926</h3><p class="ax-product__fit">Fits the 500, 700 and 900 series</p><div class="ax-product__price">349 SEK</div><a class="ax-btn" href="#" data-ax-buy>Add to basket</a><div class="ax-toast" aria-live="polite"></div></div>
 <div class="ax-product"><div class="ax-product__img"><img src="img/skin-nothing-sucks.jpg" alt="Skin sheet with the Nothing sucks like Electrolux design" loading="lazy"></div><h3>Archive Skin · Nothing sucks like Electrolux</h3><p class="ax-product__fit">Fits the 500, 700 and 900 series</p><div class="ax-product__price">349 SEK</div><a class="ax-btn" href="#" data-ax-buy>Add to basket</a><div class="ax-toast" aria-live="polite"></div></div>
 </div>
-<p class="ax-retail">Also available in store at selected retailers.</p>
-</div></section>
-
-<section class="ax-section ax-section--green" id="campaign" aria-labelledby="ax-h-kampanj"><div class="ax-wrap ax-campaign">
-<div><span class="ax-tag" style="color:#f0c9a8">Campaign</span>
-<h2 class="ax-h2" id="ax-h-kampanj">Which part of the archive is yours?</h2>
-<p class="ax-quote">“Nothing sucks like Electrolux.”</p>
-<p class="ax-lead">In the campaign every model gets its own poster in the style of the archive, and you can create your own from any design. Share yours with #MyElectroluxArchive.</p>
-<div class="ax-btns" style="margin-top:22px"><a class="ax-btn" href="#skins-shop">Find your design</a></div>
 </div>
-<div class="ax-campaign__imgs"><img src="img/poster-nothing-sucks.jpg" alt="Campaign poster: Archive Skins, Nothing sucks like Electrolux" loading="lazy"><img src="img/poster-luxmetoden.jpg" alt="Campaign poster: Archive Skins, Luxmetoden" loading="lazy"></div>
+</details>
 </div></section>
 '''
 
@@ -106,14 +89,13 @@ NOTES = '''
 <span class="ax-tag">Note on this prototype</span>
 <h2>What has changed compared with today's page</h2>
 <ol>
-<li><b>Warmer palette</b> taken from the 1920s–30s advertising: paper tones, ink brown, forest green and Lux red instead of navy and white.</li>
+<li><b>Warmer palette</b> taken from the 1920s–30s advertising: paper tones instead of white and Lux red for headings, while Electrolux navy stays.</li>
 <li><b>Archive Skins at purchase:</b> the finish picker under the product name. Luxmetoden is the default; the standard design is still available.</li>
 <li><b>Skins sold separately</b> for existing models, online and in store.</li>
-<li><b>Heritage before specifications:</b> the archive and its story come before the bundle offer and technical data.</li>
-<li><b>The campaign</b> (AI-generated posters in the archive's style) gets its own place on the product page.</li>
+<li><b>Heritage before specifications, kept short:</b> one Archive Skins section before the bundle offer and technical data; the archive stories and the skins for existing models open on demand.</li>
 <li><b>News shown in the page</b> as a small label above the product name, instead of the banner at the top.</li>
 </ol>
-<p>The aim is a clearer product-level identity built on Electrolux's history in vacuum cleaners. The skin images are concept images; prices, fit and campaign names are assumptions in the prototype. <a href="../">Compare with the unchanged page</a>.</p>
+<p>The aim is a clearer product-level identity built on Electrolux's history in vacuum cleaners. The skin images are concept images; prices and fit are assumptions in the prototype. <a href="../">Compare with the unchanged page</a>.</p>
 </div></div></section>
 '''
 
